@@ -5,8 +5,16 @@
 1. Made required settings and enabled SSH in raspberry pi using an ethernet cable.
 1. Established connection between laptop and raspberry pi using Wifi dongle and hotspot of laptop via connectifier desktop app.Hence the raspberry pi could be accessed through the laptop without the need of external monitor,keyboard, mouse and other accessories.
 
-* 27th-29th May - Tried some basic buzzer, led programs,understood and tested the main board pins and their functionalities, updated the OS of raspberry pi, installed some required softwares and libraries.
+* 27th May - Tried some basic buzzer, led programs,understood and tested the main board pins and their functionalities, updated the OS of raspberry pi, installed some required softwares and libraries.
 
-* 30th-31st May - Interfaced the ADC IC (MCP3008) with raspberry pi and tested the analog values given out by all the IR proximity and white line sensors. Also wrote and tested code to calculate the distance of the objects from the sharp IR sensors.This ADC IC works on SPI serial communication protocol, hence SPI was enabled in R Pi.   
+* 29th-30th May - Interfaced the ADC IC (MCP3008) with raspberry pi and tested the analog values given out by all the IR proximity and white line sensors on Firebird V. Also wrote and tested code to calculate the distance of the objects from the sharp IR sensors.This ADC IC communicates with Rpi on SPI serial communication protocol, hence SPI was enabled in RPi.  
+
+* 31st May - LCD of the Firebird V robot was interfaced with Rpi and the code was written and tested.
+
+* 1st June - Since the Rpi has very few GPIO pins, in order to use all the accessories of Firbird V like sensors, motors, communication ports, LCD etc we need more pins, hence port expander IC(MCP23017) was interfaced with Rpi and previously written codes were tested with the new GPIO ports.
+
+* 2nd June - Interfaced the Xbee wireless communication module and tested its fuctionality. The Tx and Rx ports of which
+were available at the UART0 pins in the main board of Firebird V robot.
+
   
 
