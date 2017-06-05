@@ -1,17 +1,19 @@
-* 23rd-24th May - Read the hardware manual of Firebird V robot thoroughly
+* 23rd May - Read the hardware manual of Firebird V robot thoroughly
 
-* 25th-26th May - Started working with raspberry pi.
+* 24th-25th May - Started working with raspberry pi.
 1. Installed Raspbian OS in the raspberry pi using the preformatted SD card with the help of Win32Discimager.
 1. Made required settings and enabled SSH in raspberry pi using an ethernet cable.
 1. Established connection between laptop and raspberry pi using Wifi dongle and hotspot of laptop via connectifier desktop app.Hence the raspberry pi could be accessed through the laptop without the need of external monitor,keyboard, mouse and other accessories.
 
-* 27th May - Tried some basic buzzer, led programs,understood and tested the main board pins and their functionalities, updated the OS of raspberry pi, installed some required softwares and libraries.
+* 26th May - Tried some basic buzzer, led programs,understood and tested the main board pins and their functionalities, updated the OS of raspberry pi, installed some required softwares and libraries.
 
-* 29th-30th May - Interfaced the ADC IC (MCP3008) with raspberry pi and tested the analog values given out by all the IR proximity and white line sensors on Firebird V. Also wrote and tested code to calculate the distance of the objects from the sharp IR sensors.This ADC IC communicates with Rpi on SPI serial communication protocol, hence SPI was enabled in RPi.  
+* 27th-29th May - Interfaced the ADC IC (MCP3008) with raspberry pi and tested the analog values given out by all the IR proximity and white line sensors on Firebird V. Also wrote and tested code to calculate the distance of the objects from the sharp IR sensors.This ADC IC communicates with Rpi on SPI serial communication protocol, hence SPI was enabled in RPi.  
 
-* 31st May - LCD of the Firebird V robot was interfaced with Rpi and the code was written and tested.
+* 30th May - LCD of the Firebird V robot was interfaced with Rpi and the code was written and tested.
 
-* 1st June - Since the Rpi has very few GPIO pins, in order to use all the accessories of Firbird V like sensors, motors, communication ports, LCD etc we need more pins, hence port expander IC(MCP23017) was interfaced with Rpi and previously written codes were tested with the new GPIO ports.
+* 31st May - Since the Rpi has very few GPIO pins, in order to use all the accessories of Firbird V like sensors, motors, communication ports, LCD etc we need more pins, hence port expander IC(MCP23017) was interfaced with Rpi and previously written codes were tested with the new GPIO ports.
+
+* 1st June - Interfaced motor and motor drivers on the main board with Rpi and codes were written to test its functionality. Also, wheel encoders were tested and motors were controlled using the feedback from these encoders.
 
 * 2nd June - Interfaced the Xbee wireless communication module and tested its fuctionality. The Tx and Rx ports of which
 were available at the UART0 pins in the main board of Firebird V robot.
