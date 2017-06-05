@@ -18,3 +18,4 @@ were available at the UART0 pins in the main board of Firebird V robot.
 
 * 3rd June - Rpi powering circuit was developed and tested. Also, the battery voltage indicating circuit using the bar graph LEDs was developed and tested.
 
+* 5th June - The documentation of the work done till date and PPT with fritzing diagrams to show the circuit connections were made. 
