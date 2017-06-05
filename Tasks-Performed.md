@@ -16,5 +16,5 @@
 * 2nd June - Interfaced the Xbee wireless communication module and tested its fuctionality. The Tx and Rx ports of which
 were available at the UART0 pins in the main board of Firebird V robot.
 
-  
+* 3rd June - Rpi powering circuit was developed and tested. Also, the battery voltage indicating circuit using the bar graph LEDs was developed and tested.
 
